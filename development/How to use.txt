@@ -1,0 +1,126 @@
+﻿Silver Palace Controller Converter 1.2.0 (preview)
+Windows 10 or 11 (x64) with .NET Framework 4.8
+
+Use one DualSense or DUALSHOCK 4 as an Xbox 360 controller while Silver Palace
+is in focus. This is an unofficial app. You can install it before the game.
+
+GET STARTED
+
+1. Right-click the ZIP, choose Extract All, and open the extracted folder.
+2. Double-click "Start Silver Palace Pad.exe". Keep it next to
+   SilverPalacePad-Setup-1.2.0-x64.exe. The launcher checks the installer and
+   runs it on first use or when an update is available in that folder.
+3. If ViGEmBus is missing, the app uses WinGet to download and install version
+   1.22.0 from the official source. This requires an internet connection and
+   administrator approval in Windows. The app does not replace an existing
+   driver or restart your PC automatically.
+
+ViGEmBus is a third-party driver that is no longer maintained.
+To install it later, run the standalone installer instead. On the last screen,
+clear "Open the app and install ViGEmBus if needed" before selecting Finish.
+Open the app from its shortcut later and select Install driver.
+
+LANGUAGE
+
+The launcher and app use the Windows display language on first use. Japanese
+Windows defaults to Japanese. Other languages default to English.
+To change the language, select English or 日本語 at the top right. The app
+remembers your choice. The standalone installer also lets you choose a language.
+The English and Japanese ZIPs contain the same program with different file names
+and instructions. Both guides are installed in the app folder.
+
+UPDATING FROM AN OLDER VERSION
+
+You can update directly from 1.0.0. Do not uninstall the old app or ViGEmBus.
+Close 1.0.0 with the X in the title bar. In a later version, use Tray menu >
+Quit for this session (今回は終了) if the app is running in the system tray.
+Extract the new ZIP to a separate folder and run "Start Silver Palace Pad.exe".
+Your game path and existing preferences carry over. When you update from 1.0.0,
+the new option to start at sign-in is on by default. Existing Japanese shortcuts
+keep their names.
+
+PLAYING
+
+• Close other controller mapping apps such as DS4Windows.
+• Connect one DualSense or DUALSHOCK 4 via Bluetooth or a USB data cable.
+  Press a button to see the corresponding Xbox input in the app.
+• Start Silver Palace. With the game in focus, release the buttons, sticks and
+  triggers once. Switching away disconnects the virtual controller. Return to the
+  game and release the controls to start mapping again.
+
+By default, × maps to A, ○ to B, □ to X and △ to Y. Turn on "Swap ○ and ×"
+to use ○ for A and × for B. Your choice is saved. The PS button, touchpad,
+vibration and motion controls are not supported.
+
+The original controller stays visible to Windows. While mapping is active, other
+apps may also see the virtual Xbox controller. Physical Xbox controllers are
+not remapped.
+
+KEYBOARD AND MOUSE
+
+The app ignores slight drift near the center of both sticks. There is nothing
+to adjust. Let go of the controller and try moving with the keyboard and looking
+around with the mouse. If either stops working, select Pause, return to the game
+and try again. To use the controller again, select Resume and return to the game.
+
+The correction only affects stick input sent by this app. It cannot change input
+that the game reads directly or receives from other software. Using a controller
+alongside the keyboard and mouse in the game has not been verified.
+
+SYSTEM TRAY
+
+By default, the app starts in the system tray when you sign in to Windows.
+Closing the window with X leaves the app running. Click the tray icon to reopen
+the window. Look under the up arrow near the clock if the icon is hidden.
+You can also use the desktop or Start menu shortcut.
+
+Right-click the tray icon or select Tray menu in the app.
+• Pause disconnects the virtual controller. Resume turns mapping back on.
+• Quit for this session exits without changing your auto-start preference.
+• Turn off auto-start and quit also stops the app from starting at sign-in.
+
+If you quit while paused, the app will not start at the next sign-in. Open it
+from the shortcut and select Resume. With auto-start off, closing the window
+quits the app. To turn it back on, select "Start at sign-in and stay in the
+system tray".
+
+TROUBLESHOOTING
+
+• If an app update is interrupted, open the standalone installer and run
+  setup again.
+• If setup is slow, check for a Windows approval prompt. The app normally waits
+  for installation to finish before quitting. If "Quit app and let setup continue"
+  appears, you can leave the installer running and check the driver next time.
+• Check again verifies driver status and, if needed, the download source.
+  It does not install a driver. If you canceled setup, select Install driver.
+• If WinGet is missing, update App Installer in the Microsoft Store. To install
+  manually, open Official download page and select the following under Assets.
+  ViGEmBus_1.22.0_x64_x86_arm64.exe
+  https://github.com/nefarius/ViGEmBus/releases/tag/v1.22.0
+  Save your work and restart Windows if prompted. Then select Check again.
+• If the game is not detected, keep it running and select Use running game.
+  Alternatively, select Choose .exe and find SilverPalaceClient-Win64-Shipping.exe
+  in SilverPalace\Binaries\Win64. Select Auto-detect to clear the saved path.
+• If mapping does not resume, release all controls. If Left stick, Right stick,
+  LT or RT remains on screen, check the connection and the physical controls.
+• If an input registers twice, pause mapping and check Steam Input and other
+  mapping apps. Some games do not detect controllers connected after launch.
+
+WINDOWS SECURITY
+
+This preview is unsigned. Windows 11 Smart App Control may block it. This
+setting affects your entire PC. If Windows blocks the app or reports a threat,
+or if a file fails verification, stop. Keep Microsoft Defender Antivirus enabled.
+
+UNINSTALLING
+
+Choose Tray menu > Turn off auto-start and quit. If auto-start is already off,
+close the window with X. Open Windows Settings > Apps > Installed apps
+(Apps & features on Windows 10). To find the app, copy and paste its original
+registered name into the search box and select Uninstall.
+
+白銀の城 コントローラー変換
+
+This removes the program, shortcuts and startup entry. It leaves the game,
+ViGEmBus, button mapping preference, game path and log files in place. Other
+apps may use the driver. Running the ZIP launcher again reinstalls the app.

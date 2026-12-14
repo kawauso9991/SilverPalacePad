@@ -1,0 +1,76 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" Title="白銀の城 コントローラー変換" Width="638" Height="798" MinWidth="420" MinHeight="380" WindowStartupLocation="CenterScreen" Background="#EFF3F8" FontFamily="Yu Gothic UI" FontSize="14" Foreground="#192F4A" UseLayoutRounding="True">
+<Window.Resources>
+  <Style TargetType="Button">
+    <Setter Property="Foreground" Value="#163D5D"/><Setter Property="Background" Value="#E4EDF6"/>
+    <Setter Property="Padding" Value="14,8"/><Setter Property="Cursor" Value="Hand"/>
+    <Setter Property="FontWeight" Value="SemiBold"/><Setter Property="Margin" Value="0,4,8,2"/>
+    <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Button">
+      <Border CornerRadius="7" Background="{TemplateBinding Background}" Padding="{TemplateBinding Padding}" Name="Box"><ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/></Border>
+      <ControlTemplate.Triggers><Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Box" Property="Opacity" Value="0.8"/></Trigger>
+      <Trigger Property="IsPressed" Value="True"><Setter TargetName="Box" Property="Opacity" Value="0.55"/></Trigger>
+      <Trigger Property="IsEnabled" Value="False"><Setter TargetName="Box" Property="Opacity" Value="0.5"/></Trigger></ControlTemplate.Triggers>
+    </ControlTemplate></Setter.Value></Setter>
+  </Style>
+  <Style TargetType="TextBlock"><Setter Property="TextWrapping" Value="Wrap"/></Style>
+  <Style TargetType="Border" x:Key="Card" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"><Setter Property="CornerRadius" Value="12"/><Setter Property="Background" Value="White"/><Setter Property="Padding" Value="20,14"/><Setter Property="Margin" Value="0,0,0,10"/></Style>
+</Window.Resources>
+<ScrollViewer Background="#EFF3F8" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+<StackPanel Margin="20,18,20,12">
+  <DockPanel Margin="2,0,0,15">
+    <Image Name="Logo" Width="46" Height="46" Margin="0,0,12,0"/>
+    <Button Name="Pause" DockPanel.Dock="Right" VerticalAlignment="Center" Margin="8,0,0,0" Background="#163553" Foreground="White"/>
+    <Button Name="LanguageToggle" DockPanel.Dock="Right" VerticalAlignment="Center" Padding="10,7" Margin="5,0,0,0" FontSize="13">English</Button>
+    <StackPanel VerticalAlignment="Center"><TextBlock Name="GameTitle" FontWeight="Bold" FontSize="21"/><TextBlock Name="AppSubtitle" Foreground="#4C647B"/></StackPanel>
+  </DockPanel>
+  <Border Style="{StaticResource Card}" Background="#142E4B" Padding="20,17">
+    <StackPanel>
+      <TextBlock Name="Status" Foreground="#74EBDA" FontSize="19" FontWeight="Bold"/>
+      <TextBlock Name="Detail" Margin="0,5,0,0" Foreground="#F1F7FD"/>
+      <Button Name="LeaveInstaller" Visibility="Collapsed" HorizontalAlignment="Left" Padding="10,5" FontSize="13"/>
+      <TextBlock Name="Last" Foreground="#B4D9F4" FontSize="13"/>
+    </StackPanel>
+  </Border>
+  <Border Style="{StaticResource Card}">
+    <StackPanel>
+      <DockPanel><TextBlock Name="PadHeading" FontWeight="Bold" FontSize="16" Margin="0,0,18,0"/><TextBlock Name="Pad" Foreground="#126D70" VerticalAlignment="Center"/></DockPanel>
+      <TextBlock Name="Preview" Margin="0,5,0,8"/>
+      <Border Background="#F1F6FB" Padding="12,7" CornerRadius="6"><TextBlock Name="Mapping" FontWeight="SemiBold" Foreground="#365477">× → A　　 ○ → B　　 □ → X　　 △ → Y</TextBlock></Border>
+      <WrapPanel Margin="2,9,0,1">
+        <CheckBox Name="SwapButtons" Margin="0,0,20,0" VerticalContentAlignment="Center" Foreground="#163D5D"/>
+        <TextBlock Name="DriftHelp" VerticalAlignment="Center" FontSize="13" Foreground="#476078"/>
+      </WrapPanel>
+    </StackPanel>
+  </Border>
+  <Border Style="{StaticResource Card}">
+    <StackPanel>
+      <TextBlock Name="DriverHeading" FontWeight="Bold" FontSize="16"/>
+      <TextBlock Name="Driver" Margin="0,4,0,2"/>
+      <StackPanel Name="DriverHelp">
+        <TextBlock Name="DriverHint" Foreground="#384F6A" Margin="0,1,0,4" FontSize="13"/>
+        <ProgressBar Name="DriverProgress" Height="4" Margin="0,5,0,7" IsIndeterminate="True" Foreground="#086D71" Visibility="Collapsed"/>
+        <WrapPanel><Button Name="Install" Background="#086D71" Foreground="White" Visibility="Collapsed"/><Button Name="Check"/><Button Name="Download"/></WrapPanel>
+        <TextBlock Name="DriverEol" Foreground="#50677D" Margin="0,3,0,0" FontSize="12"/>
+      </StackPanel>
+    </StackPanel>
+  </Border>
+  <Border Style="{StaticResource Card}">
+    <StackPanel>
+      <TextBlock Name="GameHeading" FontWeight="Bold" FontSize="16"/>
+      <TextBlock Name="Target" Margin="0,4,0,3"/>
+      <WrapPanel><Button Name="Find"/><Button Name="Browse"/><Button Name="Reset"/></WrapPanel>
+      <TextBlock Name="Note" Foreground="#9E411A"/>
+    </StackPanel>
+  </Border>
+  <Border Style="{StaticResource Card}" Padding="20,11">
+    <StackPanel>
+      <DockPanel>
+        <Button Name="TrayMenu" DockPanel.Dock="Right" Margin="8,0,0,0" Padding="10,5" VerticalAlignment="Center" FontSize="13"/>
+        <CheckBox Name="AutoLaunch" IsChecked="True" Foreground="#163D5D" FontWeight="SemiBold" VerticalAlignment="Center" VerticalContentAlignment="Center"><TextBlock Name="StartupText"/></CheckBox>
+      </DockPanel>
+      <TextBlock Name="TrayHelp" Margin="0,4,0,0" Foreground="#476078" FontSize="13"/>
+      <TextBlock Name="SettingsNote" Visibility="Collapsed" Margin="0,4,0,0" Foreground="#9E411A" FontSize="13"/>
+    </StackPanel>
+  </Border>
+  <TextBlock Name="OtherApps" Margin="3,0" FontSize="13" Foreground="#476078"/>
+</StackPanel>
+</ScrollViewer></Window>
